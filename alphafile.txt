@@ -10,3 +10,5 @@ main branch content 2
 
 main branch content
 feature2 content
+
+freature2 reflog reset
